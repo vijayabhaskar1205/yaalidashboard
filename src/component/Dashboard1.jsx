@@ -15,7 +15,7 @@ import { GiThrustBend } from "react-icons/gi";
 import { CiPause1 } from "react-icons/ci";
 import { FaSquare } from "react-icons/fa";
 
-const Dashboard = () => {
+const Dashboard1 = () => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   return (
@@ -477,4 +477,4 @@ const Dashboard = () => {
   )
 }
 
-export default Dashboard
+export default Dashboard1

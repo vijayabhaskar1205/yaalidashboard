@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
-import Dashboard from './component/dashboard'
 import Tasks from './component/Tasks'
+import Dashboard1 from './component/Dashboard1'
 
 
 function App() {
@@ -10,7 +10,7 @@ function App() {
     <>
     <BrowserRouter>
     <Routes>
-      <Route path='/' element={<Dashboard/>}/>
+      <Route path='/' element={<Dashboard1/>}/>
       <Route path='/task' element={<Tasks/>}/>
     
       
